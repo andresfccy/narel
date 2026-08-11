@@ -1,5 +1,5 @@
 # Specifications
 
-No specification is declared in Cycle 0. Cycle 1 will derive the minimum
-versioned JSON fixture from the static-page scenario.
-
+`static-page/hello.json` is the first versioned specification fixture.
+`hello.inspect.json` is its reviewed normalized inspection golden. Neither is
+generated Web output.
