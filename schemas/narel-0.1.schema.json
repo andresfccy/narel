@@ -1,0 +1,46 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://narel.dev/schemas/narel-0.1.schema.json",
+  "title": "Narel 0.1 static document",
+  "type": "object",
+  "required": ["narel", "document"],
+  "properties": {
+    "narel": {
+      "const": "0.1"
+    },
+    "document": {
+      "type": "object",
+      "required": ["nodes"],
+      "properties": {
+        "nodes": {
+          "type": "array",
+          "items": {
+            "oneOf": [
+              {
+                "type": "object",
+                "required": ["type", "level", "text"],
+                "properties": {
+                  "type": { "const": "heading" },
+                  "level": { "type": "integer", "minimum": 1, "maximum": 6 },
+                  "text": { "type": "string" }
+                },
+                "additionalProperties": false
+              },
+              {
+                "type": "object",
+                "required": ["type", "text"],
+                "properties": {
+                  "type": { "const": "text" },
+                  "text": { "type": "string" }
+                },
+                "additionalProperties": false
+              }
+            ]
+          }
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": false
+}

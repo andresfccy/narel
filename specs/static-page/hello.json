@@ -1,0 +1,16 @@
+{
+  "narel": "0.1",
+  "document": {
+    "nodes": [
+      {
+        "type": "heading",
+        "level": 1,
+        "text": "Hello Narel"
+      },
+      {
+        "type": "text",
+        "text": "A semantic frontend."
+      }
+    ]
+  }
+}

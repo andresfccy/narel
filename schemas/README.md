@@ -1,5 +1,6 @@
 # Schemas
 
-JSON is the temporary serialization format. The first schema will be derived
-from Cycle 1 fixtures rather than invented during foundation work.
-
+JSON is the temporary serialization format. `narel-0.1.schema.json` records the
+exact schema derived from the Cycle 1 static-page fixture. It admits only an
+ordered document containing heading and text nodes and rejects extra fields.
+The schema is a serialization contract, not the typed semantic model.

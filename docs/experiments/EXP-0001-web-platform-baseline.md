@@ -1,6 +1,6 @@
 # EXP-0001: Web Platform baseline
 
-- Status: Planned
+- Status: In progress
 - Target cycles: 1–3
 
 ## Question
@@ -23,5 +23,8 @@ exceeds the handwritten baseline without compensating semantic clarity.
 
 ## Results
 
-Not started.
-
+Cycle 1 established only the semantic side of the static-page case: a 236-byte
+specification parses into Document, Heading, and Text semantics and produces a
+byte-identical 236-byte normalized inspection golden. Invalid version, node
+type, and heading rank cases are rejected with source spans. No Web output or
+baseline comparison exists yet, so the experiment's main question remains open.

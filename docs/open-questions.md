@@ -7,13 +7,13 @@ are cycle gates, not calendar promises.
 
 | ID | Status | Question | Why it matters | Deadline | Related |
 |---|---|---|---|---|---|
-| Q-001 | Open | Which of View, State, Event, Transition, Constraint, Invariant, Action are minimum primitives? | Prevents speculative core vocabulary. | Cycle 1 schema | EXP-0001 |
-| Q-002 | Open | Is the typed semantic model initially the canonical IR, or is a separate IR required? | Defines normalization and crate boundaries. | Cycle 1 types | ADR-0003 |
+| Q-001 | Investigating | Which semantic primitives are minimally required? Cycle 1 evidence admits only Document, Heading, and Text; later fixtures may justify more. | Prevents speculative core vocabulary. | Each fixture cycle | EXP-0001 |
+| Q-002 | Decided | The typed `SemanticDocument` is initially the canonical IR; add a separate IR only with lowering evidence. | Avoids a duplicate representation without semantic value. | Revisit during Cycle 2 lowering | ADR-0003, Iteration 0001 |
 | Q-003 | Open | No styling, tokens, or a small declarative style model for MVP? | Arbitrary CSS can undermine semantic intent. | Before Cycle 2 | EXP-0001 |
 | Q-004 | Open | What is the minimal local state/transition/effect model? | Enables one stateful fixture without a runtime framework. | Cycle 2 design | EXP-0001 |
 | Q-005 | Open | What observable behavior constitutes semantic equivalence? | Future exporter conformance depends on it. | Cycle 3 | EXP-0001 |
-| Q-006 | Open | Is raw HTML entirely forbidden in MVP, and what evidence could justify an escape hatch? | Shapes safety and expressiveness. | Cycle 1 schema | Constitution |
-| Q-007 | Open | Which source-location data survives parsing/normalization? | Diagnostics and future source maps need it. | Cycle 1 parser | Testing strategy |
+| Q-006 | Decided | Raw HTML is forbidden for the MVP absent a superseding ADR; the Cycle 1 `raw_html` fixture is deterministically rejected. | Preserves safe construction while no fixture demonstrates an escape hatch's value. | Revisit only with concrete blocked semantics | Constitution, Iteration 0001 |
+| Q-007 | Investigating | Cycle 1 preserves UTF-8 byte offsets and derived one-based line/column spans in diagnostics; future semantic/source-map identity remains open. | Diagnostics are proven, generated source maps are not. | Before generated source maps | Testing strategy, Iteration 0001 |
 | Q-008 | Open | Which npm bridge best supports Node, pnpm, and Bun? | Determines packaging and release complexity. | Cycle 4 | ADR-0009 |
 
 ## P1 — needed before serious adoption
@@ -43,4 +43,3 @@ are cycle gates, not calendar promises.
 | Q-206 | Deferred | What semantic package ecosystem is safe? | Reuse creates compatibility and trust questions. | Unscheduled | Q-108 |
 | Q-207 | Deferred | Are multi-agent orchestration, adaptive autonomy, and autonomous low-risk changes valuable? | Trust and cost must be evidence-based. | Post-MVP | AI-native |
 | Q-208 | Deferred | How should enterprise audit/governance and semantic merge conflicts work? | Needed only at larger scale. | Unscheduled | Q-102 |
-
