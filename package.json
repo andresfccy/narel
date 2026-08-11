@@ -1,0 +1,10 @@
+{
+  "name": "narel-workspace",
+  "private": true,
+  "packageManager": "pnpm@11.8.0",
+  "scripts": {
+    "check": "pnpm --filter narel-local check",
+    "pack:local": "pnpm --filter narel-local pack"
+  }
+}
+

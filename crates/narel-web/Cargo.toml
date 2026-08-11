@@ -1,0 +1,15 @@
+[package]
+name = "narel-web"
+description = "Native Web Platform lowering boundary for Narel"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+narel-core = { path = "../narel-core" }
+
+[lints]
+workspace = true
+

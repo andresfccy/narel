@@ -1,0 +1,19 @@
+{
+  "name": "narel-local",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Temporary local npm-facing distribution layer for Narel",
+  "bin": {
+    "narel": "bin/narel.js"
+  },
+  "files": [
+    "bin/narel.js",
+    "README.md"
+  ],
+  "scripts": {
+    "check": "node --check bin/narel.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
